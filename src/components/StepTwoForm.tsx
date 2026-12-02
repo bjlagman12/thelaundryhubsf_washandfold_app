@@ -62,6 +62,10 @@ const StepTwoForm: React.FC<StepTwoFormProps> = ({
       ? [
           { label: "Drop-off Method", value: "Locker" },
           { label: "Locker Number(s)", value: values.lockerNumbers || "N/A" },
+          {
+            label: "Pickup",
+            value: values.lockerPickup ? "Locker" : "At the store",
+          },
         ]
       : [
           { label: "Drop-off Date", value: formatDate(values.dropOffDate) },

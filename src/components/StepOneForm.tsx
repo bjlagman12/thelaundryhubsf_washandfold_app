@@ -439,6 +439,18 @@ const StepOneForm: React.FC<StepOneProps> = ({
               </p>
             </div>
 
+            <div className="flex items-start gap-2">
+              <input
+                id="lockerPickup"
+                type="checkbox"
+                className="mt-1"
+                {...register("lockerPickup")}
+              />
+              <label htmlFor="lockerPickup">
+                I would like to pick up my clean clothes from a locker too.
+              </label>
+            </div>
+
             <div>
               <div className="flex items-start gap-2">
                 <input

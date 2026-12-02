@@ -26,6 +26,7 @@ export type OrderForm = {
   dropOffMethod: "attendant" | "locker";
   lockerNumbers?: string;
   lockerConfirmed?: boolean;
+  lockerPickup?: boolean;
 };
 
 const CustomerForm: React.FC = () => {
@@ -56,6 +57,7 @@ const CustomerForm: React.FC = () => {
       dropOffMethod: "attendant",
       lockerNumbers: "",
       lockerConfirmed: false,
+      lockerPickup: false,
     },
   });
 

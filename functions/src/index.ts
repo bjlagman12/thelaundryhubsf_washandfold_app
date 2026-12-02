@@ -52,7 +52,7 @@ export const sendSmsOnOrder = onDocumentCreated(
 - Service Type: ${order.serviceType}
 ${
   isLocker
-    ? `- Drop-off: LOCKER ${order.lockerNumbers}\n`
+    ? `- Drop-off: LOCKER ${order.lockerNumbers}\n- Pickup: ${order.lockerPickup ? "LOCKER PICKUP requested" : "Standard (not locker)"}\n`
     : `- Drop-off Date: ${new Date(order.dropOffDate).toLocaleDateString("en-US", {
         month: "long",
         day: "2-digit",

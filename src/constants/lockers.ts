@@ -1,9 +1,9 @@
-// Temporary locker numbers (back of the store). Update here if they change.
+// Locker numbers (back of the store). Update here if they change.
 export const LOCKER_LAYOUT: { id: string; position: string }[] = [
-  { id: "23", position: "Top left" },
-  { id: "25", position: "Top right" },
-  { id: "24", position: "Bottom left" },
-  { id: "26", position: "Bottom right" },
+  { id: "1", position: "Top left" },
+  { id: "2", position: "Top right" },
+  { id: "3", position: "Bottom left" },
+  { id: "4", position: "Bottom right" },
 ];
 
 export const MAX_LOCKERS = 2;
